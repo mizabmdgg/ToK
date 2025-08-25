@@ -19,7 +19,11 @@ Map table[] = {
     {'P', "\xD0\xA0"}, {'p', "\xD1\x80"},
     {'T', "\xD0\xA2"},
     {'X', "\xD0\xA5"}, {'x', "\xD1\x85"},
-    {'Y', "\xD0\xA3"}
+    {'Y', "\xD0\xA3"},
+    {'I', "\xD0\x86"},
+    {'i', "\xD1\x96"},
+    {'J', "\xD0\x87"},
+    {'j', "\xD1\x97"},
 };
 const int MAP_SIZE = sizeof(table)/sizeof(table[0]);
 
